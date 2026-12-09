@@ -59,6 +59,7 @@ com.renoise.NotesRandomizer.xrnx/
   dev/                development bridge, left out of `just package`
 tests/                unit tests for the pure modules
 definitions/          the Renoise API, annotated, for the type checker
+docs/                 setup steps and renoise.com rules, for your coding assistant
 docs/renoise/         the Renoise scripting guide, offline
 ```
 
